@@ -1,15 +1,6 @@
-# Terminal Tic-Tac-Toe — C++ teaching demonstration
+# Project TTTStra — Strategic comptuer tttboard with some customized special setup for tictactoe board
 
-A reference demonstration for discussing object-oriented design. Not intended as a student submission for the CS 103 portfolio assignment, which prohibits AI use.
-
-## Run in Codio
-Upload and extract the ZIP into the workspace. Open the terminal in the directory containing the Makefile and run:
-
-    make
-    ./tictactoe
-
-Alternatively, without make:
-
+#Run in Codio
     g++ -std=c++11 -Wall -Wextra -pedantic main.cpp board.cpp player.cpp game.cpp -o tictactoe
     ./tictactoe
 
@@ -25,5 +16,3 @@ Select a game mode and enter an available board position from 1 to 9. Enter 0 du
 
 Game objects are stack allocated; the Player pointer is non-owning. No manual allocation or external libraries are needed. The project uses C++11, basic arrays, vectors, streams, inheritance and polymorphism.
 
-## Suggested demonstration
-Start a two-player round with moves 1, 4, 2, 5, 3 to see X win. Try a repeated position or nonnumeric input to show validation. In strategic mode, play 1 and then 2 to see the computer occupy the center and block your top-row win.
